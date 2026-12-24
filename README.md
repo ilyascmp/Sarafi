@@ -20,8 +20,8 @@ Use of this software is limited to the purposes and permissions expressly grante
 
 All rights not expressly granted are reserved by the applicable copyright holder. For licensing, permissions, or other inquiries, please contact:
 
-**[Your Full Name]**  
+**[Mohammad ilyas]**  
 Independent Software Developer & Consultant  
-Email: [Your Email Address]
+Email: ilyas.cmp@gmail.com
 
 *Last Updated: December 2026*
