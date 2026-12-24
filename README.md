@@ -1,6 +1,6 @@
 # Software Copyright & Usage Policy
 
-**Copyright © 2026 [Your Full Name]. All Rights Reserved.**
+**Copyright © 2026 Mohammad ilyas. All Rights Reserved.**
 
 This software, including its source code, architecture, design, structure, and associated components, is protected by applicable intellectual property and copyright laws.
 
